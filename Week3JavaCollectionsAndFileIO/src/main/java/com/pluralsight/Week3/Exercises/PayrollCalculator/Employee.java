@@ -1,4 +1,4 @@
-package com.pluralsight.Week3JavaCollectionsAndFileIO.Exercises.PayrollCalculator;
+package com.pluralsight.Week3.Exercises.PayrollCalculator;
 
 public class Employee {
            private int employeeId;

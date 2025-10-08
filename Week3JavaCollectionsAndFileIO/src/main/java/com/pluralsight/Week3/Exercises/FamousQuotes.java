@@ -1,4 +1,4 @@
-package com.pluralsight.Week3JavaCollectionsAndFileIO.Exercises;
+package com.pluralsight.Week3.Exercises;
 
 import java.util.Scanner;
 

@@ -1,4 +1,4 @@
-package com.pluralsight.Week3JavaCollectionsAndFileIO.Exercises.PayrollCalculator;
+package com.pluralsight.Week3.Exercises.PayrollCalculator;
 
 import java.io.BufferedReader;
 import java.io.FileReader;
@@ -11,7 +11,7 @@ public class PayRollCalculator {
             BufferedReader bufReader = new BufferedReader(fileReader);
             String input;
 
-            bufReader.readLine();
+            bufReader.readLine(); // throw the first line since it is not information
 
             while((input = bufReader.readLine()) !=null){
                 String[] tokens = input.split("\\|");
