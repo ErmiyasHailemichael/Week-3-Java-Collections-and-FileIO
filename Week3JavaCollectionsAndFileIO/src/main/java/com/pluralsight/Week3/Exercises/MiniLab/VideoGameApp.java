@@ -53,12 +53,13 @@ public class VideoGameApp {
 
             for(int i=0 ; i<videoGames.size(); i++){
                 sumForAverage += videoGames.get(i).getRating();
-                if(videoGames.get(i).getYear() < oldestYear){
+                if(videoGames.get(i).getYear() < oldestYear) {
                     oldestYear = videoGames.get(i).getYear();
+                }
                     if (videoGames.get(i).getPlatform().equals("PC")){
                         pcGameCount++;
                     }
-                }
+
             }
             double average = sumForAverage / videoGames.size();
             System.out.println("\nAverage rating: " + average);
@@ -70,10 +71,10 @@ public class VideoGameApp {
         } catch (IOException e) {
             System.out.println("Error reading file: " + e.getMessage());
         }
-        addVideo();
+        addNewVideoGame();
     }
     // method - title,platform,genre,year,rating
-    public static void addVideo(){
+    public static void addNewVideoGame(){
         VideoGame video = new VideoGame("FIFA","PC","Football",2019,9.9);
 
         try{
